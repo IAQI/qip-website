@@ -31,8 +31,9 @@ Read before making changes:
 ```bash
 hugo server                 # http://localhost:1313/ (needs Hugo extended, Dart Sass, Go)
 hugo server -D              # include draft pages
-# with a local clone of the module next to this repository:
-HUGO_MODULE_REPLACEMENTS="github.com/IAQI/conference-theme -> ../conference-theme" hugo server
+# with a local clone of the module next to this repository (absolute path;
+# restart the server after changing the module's layouts):
+HUGO_MODULE_REPLACEMENTS="github.com/IAQI/conference-theme -> $(cd ../conference-theme && pwd)" hugo server
 ```
 
 Before handing work back, build twice to a scratch directory (not `public/`) and
