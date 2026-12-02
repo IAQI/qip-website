@@ -113,6 +113,12 @@ enableMissingTranslationPlaceholders = true
     pageRef = '/2027'
 
   [[menu.2027]]
+    name = "Accepted Papers"   # also under Program; top level while it is the main news
+    weight = 15
+    identifier = "accepted-papers-top"
+    pageRef = "/2027/accepted-papers"
+
+  [[menu.2027]]
     name = "Program"
     weight = 20
     identifier = "program"
