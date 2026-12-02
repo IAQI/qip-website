@@ -67,7 +67,7 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 | 26 Nov 2026 | First invited keynote [speaker](/2027/speakers/) announced |
 | 20 Nov 2026 | [Registration](/2027/registration/) open; tutorial and AI Day [speakers](/2027/speakers/) and a draft [program overview](/2027/schedule/) |
 | 26 Oct 2026 | [Financial support](/2027/registration/#request-for-financial-support) applications open |
-| 26 Sep 2026 | [Program Committee](/2027/call/#program-committee) announced |
+| 26 Sep 2026 | [Program Committee](/2027/team/#program-committee) announced |
 | 5 Sep 2026 | Links to the talk and poster [submission servers](/2027/call/) posted |
 | 2 Sep 2026 | [Policy for AI in Reviewing](/2027/review-policy/) published |
 | 13 Aug 2026 | [Call for Submissions](/2027/call/) published |
