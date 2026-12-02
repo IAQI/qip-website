@@ -34,6 +34,7 @@ enableMissingTranslationPlaceholders = true
     title = "QIP Conference Website"
     date = "2027-02-20" # first day of QIP 2027 (same as params.2027.event.startDate)
     currentYear = 2027
+    math = true # LaTeX in paper titles and abstracts, typeset with MathJax (theme: layouts/partials/math.html)
     description = "International Conference on Quantum Information Processing (QIP)"
     images = ["/images/social-share.jpg"]
     email = "info@qip2027.org"
