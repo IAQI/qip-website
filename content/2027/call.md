@@ -213,6 +213,8 @@ The Program Committee reserves the right to determine how to handle submissions 
 
 ## **Program Committee**
 
+The full Program Committee, including all members, is listed on the [Committees page](/2027/team/#program-committee).
+
 ### **Program Committee Chair**
 
 Omar Fawzi, Inria and École Normale Supérieure de Lyon
