@@ -2,7 +2,7 @@
 title: Accepted Papers
 year: 2027
 type: text_page
-draft: true
+draft: false
 menu:
     2027:
         parent: program

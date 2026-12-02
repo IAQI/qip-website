@@ -16,6 +16,9 @@ layout: home
 {{< button-link label="Call For Papers"
                 url="call"
                 icon="cfp" >}}
+{{< button-link label="Accepted Papers"
+                url="/2027/accepted-papers/"
+                icon="talk" >}}
 
 {{% /jumbo %}}
 
@@ -56,13 +59,11 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 {{% /home-keydate-table %}}
 
 
-<!-- 
 {{% home-keydate-table title="Website Updates" %}}
 |Date |Event|
 |:----|:----|
-|TBD | New website created|
+| 2 Dec 2026 | [Accepted papers](/2027/accepted-papers/) published |
 {{% /home-keydate-table %}}
--->
 
 {{% /home-keydates %}}
 
