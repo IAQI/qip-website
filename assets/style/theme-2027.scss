@@ -10,7 +10,15 @@
     --box-bg: #0ecb90;       // the "What is QIP?" box
     --box-txt: #fdfdfd;
     --toc-link: #535353;     // table of contents links
-}  
+    --heading-txt: #0a7f9c;  // headings of text pages: darker teal, readable on white
+}
+
+// The theme colours text-page headings with --primary, which is white here.
+main > .text_page .content {
+  h2, h3, h4, h5, h6 {
+    color: var(--heading-txt);
+  }
+}
 
 // removes some padding and margin for the registration page to make it look better
 body.registration {

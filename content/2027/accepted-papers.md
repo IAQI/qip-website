@@ -2,7 +2,7 @@
 title: Accepted Papers
 year: 2027
 type: text_page
-draft: true
+draft: false
 menu:
     2027:
         parent: program
@@ -10,43 +10,17 @@ menu:
         identifier: accepted-papers
 ---
 
+Merged submissions are presented in one talk and are listed together.
 
-## List of Accepted Contributed Talks
+## Plenary Talks
 
-(in order of submission)
+(in order of submission number)
 
-{{< papers-accepted year=2027 >}}{{< /papers-accepted >}}
-
-
-## List of Accepted Posters
-
-(in order of submission)
-
-{{< posters-accepted year=2027 >}}
-{{< /posters-accepted >}}
+{{< papers-accepted year=2027 talk-type="plenary" >}}{{< /papers-accepted >}}
 
 
-{{/* 
+## Contributed Talks
 
-## Best Student Paper Awards
-### Theory
-Congratulations to **Tony Metger** for *Generalised entropy accumulation for quantum cryptography* with co-authors Omar Fawzi ; David Sutter ; Renato Renner
+(in order of submission number)
 
-### Experiment
-Congratulations to **Fadri Grünenfelder** for *Towards 100 Mbps secret key rate QKD* with co-authors Alberto Boaron ; Matthieu Perrenoud ; Giovanni Resta ; Raphael Houlmann ; Sylvain El-Khoury ; Hugo Zbinden -->
-
-
-
-
-<!-- Download a zip-archive of
-{{< button-link label="all posters" url="https://surfdrive.surf.nl/files/index.php/s/QujOcEzN8b7ndhH/download" icon="tar" >}} available so far.
-
-### Tue, 11 Aug, 15:15 - 17:15 (TODO set final date)
-{{< button-link label="session" url="/sessions/poster1" icon="link" >}}
-{{< posters-accepted session="tue_afternoon" >}}{{< /posters-accepted >}}
-
-### Thu, 13 Aug, 11:00 - 13:00 (TODO set final date)
-{{< button-link label="session" url="/sessions/poster2" icon="link" >}}
-{{< posters-accepted session="thu_morning">}}{{< /posters-accepted >}}
-
-*/}}
+{{< papers-accepted year=2027 talk-type="talk" >}}{{< /papers-accepted >}}

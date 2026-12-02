@@ -13,9 +13,12 @@ layout: home
 20-26 February 2027 
 </p>
 
-{{< button-link label="Call For Papers"
-                url="call"
+{{< button-link label="Submit your poster"
+                url="/2027/call/#instructions-for-poster-submissions"
                 icon="cfp" >}}
+{{< button-link label="Accepted Papers"
+                url="/2027/accepted-papers/"
+                icon="talk" >}}
 
 {{% /jumbo %}}
 
@@ -56,13 +59,20 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 {{% /home-keydate-table %}}
 
 
-<!-- 
 {{% home-keydate-table title="Website Updates" %}}
 |Date |Event|
 |:----|:----|
-|TBD | New website created|
+| 2 Dec 2026 | [Accepted papers](/2027/accepted-papers/) published |
+| 1 Dec 2026 | More [speakers](/2027/speakers/) announced |
+| 26 Nov 2026 | First invited keynote [speaker](/2027/speakers/) announced |
+| 20 Nov 2026 | [Registration](/2027/registration/) open; tutorial and AI Day [speakers](/2027/speakers/) and a draft [program overview](/2027/schedule/) |
+| 26 Oct 2026 | [Financial support](/2027/registration/#request-for-financial-support) applications open |
+| 26 Sep 2026 | [Program Committee](/2027/team/#program-committee) announced |
+| 5 Sep 2026 | Links to the talk and poster [submission servers](/2027/call/) posted |
+| 2 Sep 2026 | [Policy for AI in Reviewing](/2027/review-policy/) published |
+| 13 Aug 2026 | [Call for Submissions](/2027/call/) published |
+| 12 Jul 2026 | Key dates announced |
 {{% /home-keydate-table %}}
--->
 
 {{% /home-keydates %}}
 
