@@ -13,8 +13,8 @@ layout: home
 20-26 February 2027 
 </p>
 
-{{< button-link label="Call For Papers"
-                url="call"
+{{< button-link label="Submit your poster"
+                url="/2027/call/#instructions-for-poster-submissions"
                 icon="cfp" >}}
 {{< button-link label="Accepted Papers"
                 url="/2027/accepted-papers/"
