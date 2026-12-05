@@ -1,5 +1,5 @@
 ---
-title: 'Tutorial Talk: Quantum cryptography beyond QKD: advances and practical challenges'
+title: 'The Compressed Oracle Method In Query Complexity'
 format: tutorial
 type: sessions
 year: 2027
