@@ -15,11 +15,11 @@ content:
     links:
       - nameKey: footer_charter
         name: QIP Charter
-        url: https://qip.iaqi.org/qipcharter #charter/
+        url: https://qip.iaqi.org/qipcharter
         newTab: false
       - nameKey: footer_history
         name: QIP History
-        url: history/
+        url: https://qip.iaqi.org/previousqips
         newTab: false
       - nameKey: footer_coc
         name: QIP Code of Conduct

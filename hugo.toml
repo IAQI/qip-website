@@ -145,6 +145,20 @@ enableMissingTranslationPlaceholders = true
     weight = 60
     identifier = "about"
 
+  # The charter and the history of QIP live on the archive site, kept by the
+  # steering committee; no local copies (they went out of date).
+  [[menu.2027]]
+    name = "QIP Charter"
+    parent = "about"
+    weight = 15
+    url = "https://qip.iaqi.org/qipcharter"
+
+  [[menu.2027]]
+    name = "QIP History"
+    parent = "about"
+    weight = 20
+    url = "https://qip.iaqi.org/previousqips"
+
 [languages]
 [languages.en]
     weight = 1

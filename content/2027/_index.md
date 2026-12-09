@@ -62,6 +62,7 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 {{% home-keydate-table title="Website Updates" %}}
 |Date |Event|
 |:----|:----|
+| 9 Dec 2026 | About menu: [QIP Charter](https://qip.iaqi.org/qipcharter) and [QIP History](https://qip.iaqi.org/previousqips) now link to the QIP archive |
 | 2 Dec 2026 | [Accepted papers](/2027/accepted-papers/) published |
 | 1 Dec 2026 | More [speakers](/2027/speakers/) announced |
 | 26 Nov 2026 | First invited keynote [speaker](/2027/speakers/) announced |
