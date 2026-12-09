@@ -23,7 +23,7 @@ draft: False
 - David P&eacute;rez Garc&iacute;a | Universidad Complutense de Madrid 
 - Marco Tomamichel | National University of Singapore
 
-[Official Page of QIP Steering Committee](https://qip.iaqi.org/steeringcommittee) 
+<a href="https://qip.iaqi.org/steeringcommittee" target="_blank" rel="noopener">Official Page of QIP Steering Committee</a> 
 
 ### Program Committee
 {{< teams types="pcchairs" year=2027 >}}
