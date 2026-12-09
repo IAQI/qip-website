@@ -152,12 +152,16 @@ enableMissingTranslationPlaceholders = true
     parent = "about"
     weight = 15
     url = "https://qip.iaqi.org/qipcharter"
+    [menu.2027.params]
+      newTab = true   # leaves the site
 
   [[menu.2027]]
     name = "QIP History"
     parent = "about"
     weight = 20
     url = "https://qip.iaqi.org/previousqips"
+    [menu.2027.params]
+      newTab = true   # leaves the site
 
 [languages]
 [languages.en]

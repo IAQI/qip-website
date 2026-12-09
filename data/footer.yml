@@ -16,11 +16,11 @@ content:
       - nameKey: footer_charter
         name: QIP Charter
         url: https://qip.iaqi.org/qipcharter
-        newTab: false
+        newTab: true
       - nameKey: footer_history
         name: QIP History
         url: https://qip.iaqi.org/previousqips
-        newTab: false
+        newTab: true
       - nameKey: footer_coc
         name: QIP Code of Conduct
         url: /code-of-conduct/
