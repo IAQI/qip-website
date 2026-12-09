@@ -26,7 +26,7 @@ layout: home
 
 ## What is QIP 2027?
 
-QIP 2027 is the 30th edition of the yearly international scientific conference on the Quantum Information Processing. See the list of previous conferences <a href="https://qip.iaqi.org/previousqips"><u>here</u></a>.
+QIP 2027 is the 30th edition of the yearly international scientific conference on the Quantum Information Processing. See the list of previous conferences <a href="https://qip.iaqi.org/previousqips" target="_blank" rel="noopener"><u>here</u></a>.
 {{% /home-info %}}
 
 {{% home-keydates %}}
@@ -62,7 +62,7 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 {{% home-keydate-table title="Website Updates" %}}
 |Date |Event|
 |:----|:----|
-| 9 Dec 2026 | About menu: [QIP Charter](https://qip.iaqi.org/qipcharter) and [QIP History](https://qip.iaqi.org/previousqips) now link to the QIP archive |
+| 9 Dec 2026 | About menu: <a href="https://qip.iaqi.org/qipcharter" target="_blank" rel="noopener">QIP Charter</a> and <a href="https://qip.iaqi.org/previousqips" target="_blank" rel="noopener">QIP History</a> now link to the QIP archive |
 | 2 Dec 2026 | [Accepted papers](/2027/accepted-papers/) published |
 | 1 Dec 2026 | More [speakers](/2027/speakers/) announced |
 | 26 Nov 2026 | First invited keynote [speaker](/2027/speakers/) announced |
