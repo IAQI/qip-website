@@ -61,3 +61,5 @@ Raw HotCRP exports and registration lists contain personal data: keep them in `p
 
 ## What this site does differently
 QIP keeps its own versions of a few theme files: the colours of the schedule categories (`assets/style/_root.scss`), talk durations (`partials/_type.scss`), the venue images and spacing (`partials/_base.scss`, `_jumbo.scss`), and the sponsors page without table of contents (`layouts/partners/list.html`). Fixes to these parts of the shared theme do not reach QIP automatically.
+
+The charter and the history are not pages of this site: the About menu (in `hugo.toml`) and the footer (`data/footer.yml`) link to https://qip.iaqi.org/qipcharter and https://qip.iaqi.org/previousqips, which the steering committee keeps up to date. A new year therefore needs no `charter.md` or `history.md`; if `new_year.py` or the website guide asks for them, skip them.
