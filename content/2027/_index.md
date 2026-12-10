@@ -13,11 +13,14 @@ layout: home
 20-26 February 2027 
 </p>
 
-{{< button-link label="Submit your poster"
-                url="/2027/call/#instructions-for-poster-submissions"
-                icon="cfp" >}}
+{{< button-link label="Registration"
+                url="/2027/registration/#instructions-for-poster-submissions"
+                icon="direction" >}}
 {{< button-link label="Accepted Papers"
                 url="/2027/accepted-papers/"
+                icon="talk" >}}
+{{< button-link label="Speakers"
+                url="/2027/speakers/"
                 icon="talk" >}}
 
 {{% /jumbo %}}
