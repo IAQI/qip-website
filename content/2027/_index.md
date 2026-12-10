@@ -13,11 +13,14 @@ layout: home
 20-26 February 2027 
 </p>
 
-{{< button-link label="Submit your poster"
-                url="/2027/call/#instructions-for-poster-submissions"
-                icon="cfp" >}}
+{{< button-link label="Registration"
+                url="/2027/registration/#instructions-for-poster-submissions"
+                icon="direction" >}}
 {{< button-link label="Accepted Papers"
                 url="/2027/accepted-papers/"
+                icon="talk" >}}
+{{< button-link label="Speakers"
+                url="/2027/speakers/"
                 icon="talk" >}}
 
 {{% /jumbo %}}
@@ -58,7 +61,7 @@ QIP 2027 is the 30th edition of the yearly international scientific conference o
 Further details on submissions may be found at the [Call for Submissions](/2027/call/).
 {{% /home-keydate-table %}}
 
-
+<!--
 {{% home-keydate-table title="Website Updates" %}}
 |Date |Event|
 |:----|:----|
@@ -74,7 +77,7 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 | 13 Aug 2026 | [Call for Submissions](/2027/call/) published |
 | 12 Jul 2026 | Key dates announced |
 {{% /home-keydate-table %}}
-
+-->
 {{% /home-keydates %}}
 
 
@@ -82,7 +85,6 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
     image="/images/2027/University_Cultural_Centre.jpg"
     address="University Cultural Centre, 50 Kent Ridge Cres, Singapore 119279"
     %}}
-
 
 ## The 2027 venue
 <strong>Organized by: Centre for Quantum Technologies </strong>
