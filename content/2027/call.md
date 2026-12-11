@@ -40,7 +40,7 @@ Unless otherwise specified, all deadlines are at **23:59 Anywhere on Earth (AoE)
 - **ArXiv moderation-delay protection:** Applies to arXiv submissions made before September 30, 2026, 14:00 US Eastern Time (18:00 UTC)
 - **Talk submission deadline (only for submissions registered by September 28):** October 5, 2026
 - **Talk decision notifications:** November 30, 2026
-- **Poster submission deadline:** ~~December 4, 2026~~ extended to December 7, 2028 18:00 UTC
+- **Poster submission deadline:** ~~December 4, 2026~~ extended to December 7, 2026 18:00 UTC
 - **Target for poster decision notifications:** Within two weeks after the submission is marked complete; rolling decisions begin October 5, 2026
 
 <div class="important-changes">
