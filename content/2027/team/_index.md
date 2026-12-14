@@ -4,6 +4,10 @@ year: 2027
 type: team
 layout: list_with_header
 draft: False
+menu:
+    2027:
+        parent: about
+        weight: 35
 ---
 
 <!-- We have to include the section titles here, rather than generating them in the teams shortcode, because otherwise the .TableOfContent is incorrect. -->

@@ -5,8 +5,8 @@ draft: false
 type: no_toc
 menu:
     2027:
-        parent: about
-        weight: 55
+        parent: attend
+        weight: 110
         identifier: code-of-conduct
 ---
 
