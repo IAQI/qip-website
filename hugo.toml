@@ -123,22 +123,28 @@ enableMissingTranslationPlaceholders = true
     weight = 20
     identifier = "program"
 
-#  [[menu.2027]]
-#    name = "Attend"
-#    weight = 30
-#    identifier = "attend"
+ [[menu.2027]]
+    name = "Attend"
+    weight = 30
+    identifier = "attend"
+
+  [[menu.2027]]
+    name = "Registration"
+    weight = 40
+    identifier = "registration-top"
+    pageRef = "2027/registration"
 
   [[menu.2027]]
     name = "Sponsors"
-    weight = 40
+    weight = 50
     identifier = "sponsors"
     pageRef = "/2027/partners"
 
-  [[menu.2027]]
-    name = "Committees"
-    weight = 50
-    identifier = "committees"
-    pageRef = "/2027/team"
+  # [[menu.2027]]
+  #  name = "Committees"
+  #  weight = 50
+  #  identifier = "committees"
+  #  pageRef = "/2027/team"
 
   [[menu.2027]]
     name = "About"
