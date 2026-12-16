@@ -15,7 +15,7 @@ menu:
 |:------|:------|
 | 30 Nov 2026 | Decision notification for talks |
 | 8 Dec 2026 | Financial support application deadline |
-| ~15 Dec 2026 |  Financial support decisions announced |
+| 18 Dec 2026 |  Financial support decisions announced |
 | 31 Dec 2026 | Early Bird Registration Closes |
 | 20 Jan 2027 | Registration Closes|
 
