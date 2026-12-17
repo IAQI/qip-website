@@ -10,8 +10,11 @@ menu:
         identifier: accomodation
 ---
 
-## Recommended Accommodation
+Below are our official accomodation recommendations. 
 
+<span style="color: red; font-weight: bold;"> Beware of scam emails about accomodation or flights. The organizers will never contact participants about these topics without being contacted by the participant first. </span>
+
+## Recommended Accommodation
 
 ### 1. Park Avenue Rochester
 
