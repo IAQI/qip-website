@@ -32,7 +32,7 @@ Please use the following link with preferential rates for conference participant
 7 Science Park Dr, Singapore 119316  
 2.7 km from NUS University Cultural Centre
 
-Please use the following link and insert the corporate code "XXX” under promotion column: <span style="color: red; font-weight: bold;">coming soon</span>
+For booking enquiries, kindly email to [elwen.poon@the-ascott.com](mailto:elwen.poon@the-ascott.com) with your check-in and check-out dates and quote QIP2027
 
 - **Studio Twin** — S$170++ per room per night inclusive of 1 breakfast
 - **Studio Executive** — S$180++ per room per night inclusive of 1 breakfast
@@ -45,7 +45,7 @@ Please use the following link and insert the corporate code "XXX” under promot
 1 Rochester Park, Singapore 139212  
 3.6 km from NUS University Cultural Centre
 
-Please use the following link and insert the corporate code "XXX” under promotion column: <span style="color: red; font-weight: bold;">coming soon</span>
+For booking enquiries, kindly email to [elwen.poon@the-ascott.com](mailto:elwen.poon@the-ascott.com) with your check-in and check-out dates and quote QIP2027
 
 - **Deluxe Room King** — S$200++ per room per night inclusive of 1 breakfast
 - **Deluxe Garden Room King** — S$200++ per room per night inclusive of 1 breakfast
