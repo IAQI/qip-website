@@ -3104,7 +3104,10 @@
         "topics": [
             "cryptography"
         ],
-        "mergedwith": 1140,
+        "mergedwith": [
+            669,
+            1140
+        ],
         "options": {
             "arxiv-id": "2608.17629",
             "talk-type": "talk"
@@ -3611,6 +3614,30 @@
                 "2601.03243",
                 "2610.02154"
             ],
+            "talk-type": "talk"
+        }
+    },
+    {
+        "object": "paper",
+        "pid": 669,
+        "title": "Non-Local Search-to-Decision Over F2, and More",
+        "abstract": "Non-local search-to-decision asks whether the difficulty of two non-communicating (non-local) parties both predicting x given a bipartite state (that possibly depends on x) implies the difficulty of non-local parties both predicting the inner product <r,x>, for a uniformly random r. This problem and its variants have been extensively studied and are motivated by applications to unclonable cryptographic primitives such as unclonable encryption and copy-protection. We study the identical-challenge setting, in which both parties receive the same uniformly random vector r, in contrast to the independently sampled challenges considered in prior works. We demonstrate positive results for the cases when x and r are vectors over F_2 and over large finite fields. As a consequence, we obtain a conceptually different proof of indistinguishability-secure unclonable encryption.",
+        "authors": [
+            {
+                "first": "Prabhanjan",
+                "last": "Ananth",
+                "affiliation": "University of California, Santa Barbara"
+            }
+        ],
+        "topics": [
+            "cryptography"
+        ],
+        "mergedwith": [
+            591,
+            1140
+        ],
+        "options": {
+            "arxiv-id": "2608.19091",
             "talk-type": "talk"
         }
     },
@@ -5551,7 +5578,10 @@
         "topics": [
             "cryptography"
         ],
-        "mergedwith": 591,
+        "mergedwith": [
+            591,
+            669
+        ],
         "options": {
             "arxiv-id": "2608.18841",
             "talk-type": "talk"
