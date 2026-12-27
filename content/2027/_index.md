@@ -65,7 +65,6 @@ Further details on submissions may be found at the [Call for Submissions](/2027/
 {{% home-keydate-table title="Website Updates" %}}
 |Date |Event|
 |:----|:----|
-| 28 Dec 2026 | [Accepted papers](/2027/accepted-papers/): added a submission to one of the merged talks |
 | 11 Dec 2026 | [Accepted posters](/2027/accepted-posters/) published |
 | 11 Dec 2026 | [Call for Submissions](/2027/call/): corrected the year of the extended poster deadline (December 7, 2026) |
 | 9 Dec 2026 | About menu: <a href="https://qip.iaqi.org/qipcharter" target="_blank" rel="noopener">QIP Charter</a> and <a href="https://qip.iaqi.org/previousqips" target="_blank" rel="noopener">QIP History</a> now link to the QIP archive |
